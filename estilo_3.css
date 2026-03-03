@@ -1,0 +1,49 @@
+body{
+    margin:0;
+}
+
+.contenedor{
+    display:flex;
+}
+
+/* Lado izquierdo */
+.lado-izq{
+    width:25%;
+    display:flex;
+    flex-direction:column;
+}
+
+.azul{
+    height:200px;
+    background:linear-gradient(#6fa3e8, #4f79b9);
+    border:3px solid black;
+}
+
+.pie-naranja{
+    height:80px;
+    background:linear-gradient(#ffb347, #ff9933);
+    border:3px solid black;
+}
+
+/* Centro */
+.centro{
+    width:50%;
+    border:3px solid rgb(0, 0, 0);
+}
+
+.morado{
+    background:linear-gradient(#9c7ac7, #7e63a8);
+}
+
+/* Lado derecho */
+.lado-der{
+    width:25%;
+    display:flex;
+    flex-direction:column;
+}
+
+.rojo{
+    height:406px;
+    background:linear-gradient(#ff6b6b, #c94b4b);
+    border:3px solid black;
+}

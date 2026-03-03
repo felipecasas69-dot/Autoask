@@ -1,0 +1,28 @@
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+}
+
+/* cabecera morada (¿azul? no sé, tengo daltonismo :c) */
+.cabecera{
+    background: royalblue;
+    height: 100px;
+}
+
+/* linea roja */
+.linea-roja{
+    background: red;
+    height: 35px;   
+}
+
+/* mitad */
+.contenido{
+    background: mediumpurple;
+    height: 300px;
+}
+
+/* Pie naranja */
+.pie{
+    background: orange;
+    height: 60px;
+}

@@ -1,0 +1,37 @@
+body{
+    margin:0;
+}
+
+/* cabecera morada */
+.cabecera{
+    height:100px;
+    background: linear-gradient(#6fa3e8);
+    border:3px solid black;
+}
+
+/* columnas */
+.contenedor{
+    display:flex;
+}
+
+/* columnas */
+.color{
+    height:400px;
+    flex:1;
+    border:3px solid rgb(0, 0, 0);
+}
+
+.morado{
+    background: linear-gradient(#9c7ac7, #7e63a8);
+}
+
+.rojo{
+    background: linear-gradient(#ff6b6b, #c94b4b);
+}
+
+/* Pie */
+.pie{
+    height:80px;
+    background: linear-gradient(#ffb347, #ff9933);
+    border:3px solid black;
+}
